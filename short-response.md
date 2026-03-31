@@ -9,7 +9,7 @@ Answer each question below. Write in complete sentences (3–5 per answer).
 What is a database? Why do we use one instead of storing data in a JavaScript array on your server?
 
 **Your answer:**
-A database is a collection of structured data that is stored persistently so it can be retrieved and managed. On the other hand, JavaScript array is stored in memory and is lost when the server stops running. Databases keep data saved long-term on disk, allowing multiple users to safely access and modify it without losing information.
+A database is a collection of structured data that is stored persistently so it can be retrieved and managed. On the other hand, a JavaScript array is stored in memory and is lost when the server stops running. Databases keep data saved long-term on disk, allowing multiple users to safely access and modify it without losing information.
 ---
 
 ## Question 2
